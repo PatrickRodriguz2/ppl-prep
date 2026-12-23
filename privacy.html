@@ -54,12 +54,16 @@
     <li>which questions you have answered and whether you answered them correctly,</li>
     <li>the spaced-review schedule built from those answers,</li>
     <li>your mock exam results and timings (the full PPAER paper and the supplementary papers), and a tally of the generated nav log, loading sheet, weather and calculation questions you have answered (the ones made up on your device rather than taken from the question bank),</li>
-    <li>a count of the free practice answers and free mock exams you have used.</li>
+    <li>a count of the free practice answers and free mock exams you have used,</li>
+    <li>your exam date and study reminder settings, if you set them.</li>
   </ul>
   <p>All of it is written to files inside the app's own storage on your device &mdash; on a Mac, inside the app's sandbox container. It is never sent to any server belonging to the developer, and the developer cannot see it.</p>
 
+  <h2>Reminders, the widget and Listen and Review</h2>
+  <p>The study reminder is a notification scheduled on your device at the time you choose; the app asks for notification permission only when you switch it on, and nothing is sent to a server. The widget shows your days left and today's questions from data kept on your device. Listen and Review uses the voice built into your device to read questions aloud; it works offline, records nothing and does not use the microphone.</p>
+
   <h2>iCloud sync</h2>
-  <p>With iCloud sync on (Library &rsaquo; Sync, on unless you turn it off), each of your devices also keeps a copy of its own progress in the private database of <em>your</em> iCloud account, through Apple's CloudKit, so your iPhone, iPad and Mac can combine their progress. The copy includes the count of free practice answers and free mock exams used, so the free allowance is shared by your own devices. Only devices signed in to your Apple Account can read that copy; the developer has no access to it, and it counts towards your own iCloud storage (a few tens of kilobytes per device). Turn sync off in the Library to keep progress on one device only. To delete the iCloud copy, use Settings &rsaquo; your name &rsaquo; iCloud &rsaquo; Storage &rsaquo; PPL &amp; CPL Prep on an iPhone or iPad.</p>
+  <p>With iCloud sync on (Library &rsaquo; Sync, on unless you turn it off), each of your devices also keeps a copy of its own progress in the private database of <em>your</em> iCloud account, through Apple's CloudKit, so your iPhone, iPad and Mac can combine their progress. The copy includes the count of free practice answers and free mock exams used, so the free allowance is shared by your own devices, and your exam date if you set one. Only devices signed in to your Apple Account can read that copy; the developer has no access to it, and it counts towards your own iCloud storage (a few tens of kilobytes per device). Turn sync off in the Library to keep progress on one device only. To delete the iCloud copy, use Settings &rsaquo; your name &rsaquo; iCloud &rsaquo; Storage &rsaquo; PPL &amp; CPL Prep on an iPhone or iPad.</p>
   <p>You can erase your progress at any time with "Reset all progress" in the Library tab &mdash; with sync on, on every device signed in to your iCloud account. Deleting the app deletes the copy on that device.</p>
 
   <h2>Network access</h2>
@@ -79,7 +83,7 @@
 
   <footer>
     <p>On the web: <a href="https://aviationwrittenexam.com/exams/ppl/?utm_source=github-pages&amp;utm_campaign=support-ppl">PPL written exam guide and practice test (Canada)</a></p>
-    <p>Effective 4 October 2026, updated 16 December 2026 (answer statistics) · PPL &amp; CPL Prep is an independent study aid. It is not affiliated with, endorsed by, or a publication of Transport Canada; the examination name is referenced solely to identify the exam the app prepares candidates for.</p>
+    <p>Effective 4 October 2026, updated 23 December 2026 (exam date, reminders, widget, audio review) · PPL &amp; CPL Prep is an independent study aid. It is not affiliated with, endorsed by, or a publication of Transport Canada; the examination name is referenced solely to identify the exam the app prepares candidates for.</p>
   </footer>
 
 </main>
