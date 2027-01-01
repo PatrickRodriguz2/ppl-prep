@@ -43,7 +43,7 @@
   <h2>What the app collects</h2>
   <p>No personal information. PPL &amp; CPL Prep does not ask for your name, email address or any other personal detail, and it contains no advertising and no tracking technologies.</p>
   <h2>Anonymous usage statistics</h2>
-  <p>To see which parts of the app are used and where people stop, the app sends a small number of anonymous events to TelemetryDeck, a privacy-focused analytics service that stores its data in the European Union. An event is a short label such as "mock exam finished" or "Full Access screen shown", together with the app version, the kind of device (iPhone, iPad or Mac), its model and operating system version (for example "iPhone17,1" and "iOS 27.1"), the language setting, whether Full Access is unlocked or was just bought (and whether a purchase attempt ran in the App Store or in a test environment), for a finished session a score band (for example 60 to 79%), and, for the first 25 answers on an install, the identifier of the question (for example "reg-eq-04"), whether the answer was right, and whether it came in practice or a mock exam.</p>
+  <p>To see which parts of the app are used and where people stop, the app sends a small number of anonymous events to TelemetryDeck, a privacy-focused analytics service that stores its data in the European Union. An event is a short label such as "mock exam finished", "Full Access screen shown" (with what opened it, such as a topic or a trainer, and whether a price was showing), "Full Access screen closed" (with how it closed: a purchase, a restore, "Not now" or otherwise; a band for how long it was open, for example 3 to 9 seconds; and a band for the free questions left, for example 1 to 5), "loading graph opened" or "audio review started", together with the app version, the kind of device (iPhone, iPad or Mac), its model and operating system version (for example "iPhone17,1" and "iOS 27.1"), the language setting, whether Full Access is unlocked or was just bought, whether this copy of the app came from the App Store or runs in a test environment, for a finished session a score band (for example 60 to 79%), and, for the first 25 answers on an install, the identifier of the question (for example "reg-eq-04"), whether the answer was right, and whether it came in practice or a mock exam.</p>
   <p>Events never contain your name, email address, Apple Account, the text of questions, the option you chose, or exact scores. Each install is counted with a random identifier created on the device; it is hashed before it leaves the device, is not linked to you or your Apple Account, and is not used to track you across other apps or websites. TelemetryDeck does not store IP addresses.</p>
   <p>You can turn this off at any time in Library, "Share anonymous usage statistics". Once it is off, the app records and sends no further events.</p>
 
@@ -54,8 +54,10 @@
     <li>the spaced-review schedule built from those answers,</li>
     <li>your mock exam results and timings,</li>
     <li>a mock exam you leave before submitting it, so you can resume it on that device,</li>
-    <li>a count of the free practice questions and free mock exams you have used, for each exam.</li>
+    <li>a count of the free practice questions and free mock exams you have used, for each exam,</li>
+    <li>the exam date, if you set one.</li>
   </ul>
+  <p>The Home Screen and Lock Screen widget reads a small file the app keeps on your device for it (the exam name, the exam date and today's question counts). Audio review speaks with your device's own voices and records nothing. Neither sends anything anywhere.</p>
   <p>All of it is written to a single file inside the app's own storage on your device &mdash; on a Mac, inside the app's sandbox container. It is never sent to any server belonging to the developer, and the developer cannot see it.</p>
 
   <h2>iCloud sync</h2>
@@ -78,7 +80,7 @@
   <hr>
 
   <footer>
-    <p>Effective 13 September 2026, updated 4 October 2026 (iCloud sync and offer codes), 11 November 2026 (anonymous usage statistics) 19 November 2026 (second exam; device model and system version in the statistics) and 16 December 2026 (question identifier and right or wrong for the first 25 answers) · PPL &amp; CPL Prep is an independent study aid. It is not affiliated with, endorsed by, or a publication of the Federal Aviation Administration; the examination name is referenced solely to identify the exam the app prepares candidates for.</p>
+    <p>Effective 13 September 2026, updated 4 October 2026 (iCloud sync and offer codes), 11 November 2026 (anonymous usage statistics) 19 November 2026 (second exam; device model and system version in the statistics) 16 December 2026 (question identifier and right or wrong for the first 25 answers) 24 December 2026 (exam date, widget, audio review) and 31 December 2026 (how the Full Access screen closes; App Store or test environment on every event) · PPL &amp; CPL Prep is an independent study aid. It is not affiliated with, endorsed by, or a publication of the Federal Aviation Administration; the examination name is referenced solely to identify the exam the app prepares candidates for.</p>
   </footer>
 
 </main>
